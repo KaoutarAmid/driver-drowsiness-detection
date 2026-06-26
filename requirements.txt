@@ -1,0 +1,8 @@
+# Dependances de base (necessaires pour la logique pure et les tests)
+numpy>=1.21
+pytest>=7.0
+
+# Dependances temps reel (optionnelles : requises uniquement pour app.py).
+# Decommentez-les pour lancer l'application sur webcam :
+# opencv-python>=4.5
+# mediapipe>=0.10
